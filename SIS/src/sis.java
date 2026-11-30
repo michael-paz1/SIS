@@ -33,12 +33,35 @@ public class sis
 	}
 	private static void sortStudents() 
 		{
-		System.out.println("How would you like to sort the students?");
-		System.out.println("1)Sort by last name");
-		System.out.println("2)Sort by GPA");
-		System.out.println("3)Sort by period ");
-
+	
+		Scanner userIntInput = new Scanner(System.in);
+		Scanner userStringInput = new Scanner(System.in);
+		boolean isChanging = true;
+		while (isChanging)
+			{
+				System.out.println("How would you like to sort the students?");
+				System.out.println("1)Sort by last name");
+				System.out.println("2)Sort by GPA");
+				System.out.println("3)Sort by period ");
+			int change = userIntInput.nextInt();
+			if(change == 1)
+				{
+					sortLastName.sortLastName();
+					isChanging = false;
+				}
+			else if(change == 2)
+				{
+//					sortGpa.sortGpa();
+//					isChanging = false;
+				}
+			else
+				{
+					System.out.println("Invalid");
+					isChanging = true;
+				}
+			}
 		}
+
 
 	private static void changeGradeorSchedule() 
 		{
