@@ -7,6 +7,7 @@ public class Student {
     private String grade2;
     private String period3;
     private String grade3;
+
     public Student(String fn, String ln, String p1, String g1, String p2, String g2, String p3, String g3) {
         setFirstName(fn);
         setLastName(ln);
